@@ -13,6 +13,7 @@ Possible log types:
 
 ### Unreleased
 
+- [changed] Update `strum` and `strum_macros` to 0.28.
 - [fixed] Serialize Unicode and reserved characters in strings and attribute fields using Gerber escapes, preserving literal backslashes and commas within fields.
 
 ### v0.7.0 (2025-12-19)
